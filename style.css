@@ -20,7 +20,7 @@ h1 span {justify-content:center;margin-bottom:1rem;font-size:clamp(.78rem,1.3vw,
 h1 span:before,h1 span:after {content:"";width:3rem;height:1px;background:#bb7546}
 .hero p {margin:1.15rem 0 0;font-size:clamp(1rem,1.6vw,1.3rem)}
 b {padding:0 .45rem;color:#99532f}
-.details {display:grid;grid-template-columns:1fr .85fr 1.2fr;gap:1.15rem;margin-top:-3.4rem;position:relative;margin-bottom:1.6rem}
+.details {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin-top:-3.4rem;position:relative;margin-bottom:1.6rem}
 .details div {background:white;border:1px solid #f3e5d7;border-radius:16px;padding:1.55rem;box-shadow:0 8px 24px #4231180d}
 dd {margin:.75rem 0 0;font-size:1.1rem;font-weight:600}
 small {display:block;font-weight:400;color:#466060;margin-top:.2rem}
